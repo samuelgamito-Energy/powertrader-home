@@ -652,21 +652,27 @@
         </div>
     </section>
 
-    <!-- Novedad / Trae tu factura -->
+    <!-- Calculadoras de Consumo Eléctrico (SEO Programático) -->
     <section class="invoice-section">
         <div class="invoice-info">
-            <span class="badge-upcoming">Próximamente</span>
-            <h3 class="invoice-title">Optimiza tu factura de la luz</h3>
+            <span class="badge-upcoming" style="background: rgba(16, 185, 129, 0.14); color: #10b981; border-color: rgba(16, 185, 129, 0.35);">Herramienta Gratuita · 43 Aparatos</span>
+            <h3 class="invoice-title">Calculadoras de consumo eléctrico</h3>
             <p class="invoice-desc">
-                ¿Sospechas que estás pagando de más? Muy pronto abriremos una nueva sección donde podrás subir tu factura eléctrica en PDF. 
-                Analizaremos tu curva de consumo real periodo a periodo y te recomendaremos de forma totalmente independiente la mejor tarifa del mercado para maximizar tu ahorro.
+                ¿Quieres saber cuánto gasta exactamente cada electrodoméstico de tu casa en euros? 
+                Calcula el coste por hora, día, mes y año ajustando potencia, horas de uso y tu tarifa 2.0TD (valle, llano y punta).
             </p>
+            <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px;">
+                <a href="{{ "calculadoras/cuanto-gasta-un-termo-electrico/" | relURL }}" style="font-size: 0.82rem; padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.06); color: #e2e2e2; text-decoration: none; border: 1px solid rgba(255,255,255,0.1);">🔥 Termo eléctrico</a>
+                <a href="{{ "calculadoras/cuanto-gasta-un-aire-acondicionado/" | relURL }}" style="font-size: 0.82rem; padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.06); color: #e2e2e2; text-decoration: none; border: 1px solid rgba(255,255,255,0.1);">❄️ Aire acondicionado</a>
+                <a href="{{ "calculadoras/cuanto-cuesta-cargar-un-coche-electrico-en-casa/" | relURL }}" style="font-size: 0.82rem; padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.06); color: #e2e2e2; text-decoration: none; border: 1px solid rgba(255,255,255,0.1);">⚡ Coche eléctrico</a>
+                <a href="{{ "calculadoras/cuanto-gasta-un-radiador-electrico/" | relURL }}" style="font-size: 0.82rem; padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.06); color: #e2e2e2; text-decoration: none; border: 1px solid rgba(255,255,255,0.1);">🌡️ Radiador eléctrico</a>
+            </div>
         </div>
-        <div class="invoice-upload-mock">
-            <span class="upload-icon">📄</span>
-            <span class="upload-text">Subir factura en PDF</span>
-            <span class="upload-subtext">Estudio personalizado gratuito</span>
-        </div>
+        <a href="{{ "calculadoras/" | relURL }}" class="invoice-upload-mock" style="text-decoration: none; opacity: 1; border-style: solid; border-color: rgba(16, 185, 129, 0.45); background: rgba(16, 185, 129, 0.06); cursor: pointer;">
+            <span class="upload-icon">⚡</span>
+            <span class="upload-text" style="color: #ffffff; font-size: 0.95rem;">Abrir Calculadoras</span>
+            <span class="upload-subtext" style="color: #10b981; margin-top: 4px;">Ver los 43 electrodomésticos →</span>
+        </a>
     </section>
 
     <!-- Noticias Dinámicas -->
